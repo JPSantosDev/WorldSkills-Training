@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.activity:activity:1.13.1@aar" external-system-id="GRADLE">
+    <ANNOTATIONS>
+      <root url="jar://$USER_HOME$/.gradle/caches/9.6.0/transforms/9646d02ef4f3dc17a14cafe8bf57d930/transformed/activity-1.13.1/annotations.zip!/" />
+    </ANNOTATIONS>
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.6.0/transforms/9646d02ef4f3dc17a14cafe8bf57d930/transformed/activity-1.13.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.6.0/transforms/9646d02ef4f3dc17a14cafe8bf57d930/transformed/activity-1.13.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.6.0/transforms/9646d02ef4f3dc17a14cafe8bf57d930/transformed/activity-1.13.1/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.activity/activity/1.13.1/186c584e5c717a1a15d92e154dc9bcd47b6d2006/activity-1.13.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
